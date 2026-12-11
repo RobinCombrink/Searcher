@@ -17,4 +17,4 @@ log = "0.4.27"
 octocrab = "0.55.0"
 termcolor = "1.4.1"
 tokio = { version = "1.45.1", features = ["full"] }
-walkdir = "2.5.0"
+walkdir = "3.0.0"
